@@ -1,0 +1,141 @@
+{
+  "personal": {
+    "name": "Rahul Maithani",
+    "title": "Full Stack Developer",
+    "avatar": "👨‍💻",
+    "bio": [
+      "Creative developer passionate about building immersive web experiences",
+      "Specializing in React.js, Node.js, and modern web technologies",
+      "Currently pursuing Computer Science at Graphic Era Hill University"
+    ],
+    "stats": [
+      { "label": "Projects", "value": "15+" },
+      { "label": "Experience", "value": "1.3 Years" },
+      { "label": "Technologies", "value": "12+" }
+    ]
+  },
+  "experience": [
+    {
+      "title": "Full Stack Developer",
+      "company": "PLAYNUE SPORTS",
+      "period": "Nov 2024 - Jan 2026",
+      "description": "Developing scalable web applications for sports management platform. Building responsive interfaces with React.js and Tailwind CSS. Implementing backend services with Node.js and managing databases."
+    },
+    {
+      "title": "Intern",
+      "company": "Docsup",
+      "period": "Aug 2023 - Sep 2023",
+      "description": "Contributed to document management solutions. Gained hands-on experience with full-stack development workflows and agile methodologies."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Sports Analytics Dashboard",
+      "description": "Real-time analytics platform for sports performance tracking with interactive visualizations",
+      "emoji": "📊",
+      "tags": ["React", "Node.js", "D3.js", "MongoDB"],
+      "gradient": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+    },
+    {
+      "name": "E-Commerce Platform",
+      "description": "Full-featured online store with payment integration and inventory management",
+      "emoji": "🛒",
+      "tags": ["React", "Tailwind", "Stripe", "PostgreSQL"],
+      "gradient": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)"
+    },
+    {
+      "name": "Task Management System",
+      "description": "Collaborative project management tool with real-time updates and team features",
+      "emoji": "✅",
+      "tags": ["React", "Socket.io", "Express", "Redis"],
+      "gradient": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)"
+    },
+    {
+      "name": "Portfolio Generator",
+      "description": "Dynamic portfolio creation platform with customizable themes and templates",
+      "emoji": "🎨",
+      "tags": ["React", "Three.js", "Tailwind"],
+      "gradient": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)"
+    },
+    {
+      "name": "Weather Forecast App",
+      "description": "Location-based weather application with interactive maps and forecasts",
+      "emoji": "🌤️",
+      "tags": ["React", "API Integration", "Mapbox"],
+      "gradient": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)"
+    },
+    {
+      "name": "Chat Application",
+      "description": "Real-time messaging platform with group chats and file sharing capabilities",
+      "emoji": "💬",
+      "tags": ["React", "WebSocket", "Node.js", "MongoDB"],
+      "gradient": "linear-gradient(135deg, #30cfd0 0%, #330867 100%)"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        { "name": "React.js", "level": 90 },
+        { "name": "Tailwind CSS", "level": 85 },
+        { "name": "JavaScript", "level": 88 },
+        { "name": "HTML5/CSS3", "level": 92 },
+        { "name": "Three.js", "level": 75 }
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        { "name": "Node.js", "level": 85 },
+        { "name": "Express.js", "level": 82 },
+        { "name": "MongoDB", "level": 78 },
+        { "name": "PostgreSQL", "level": 75 },
+        { "name": "REST APIs", "level": 88 }
+      ]
+    },
+    {
+      "category": "Tools & Other",
+      "items": [
+        { "name": "Git/GitHub", "level": 85 },
+        { "name": "VS Code", "level": 90 },
+        { "name": "Figma", "level": 70 },
+        { "name": "Docker", "level": 65 }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Technology",
+      "institution": "Graphic Era Hill University",
+      "period": "2022 - 2026",
+      "description": "Computer Science Engineering. Focus on web development, data structures, algorithms, and software engineering principles.",
+      "icon": "🎓"
+    }
+  ],
+  "certifications": [
+    "Full Stack Web Development - Online Course",
+    "React Advanced Patterns - Udemy",
+    "Node.js Certification - FreeCodeCamp"
+  ],
+  "contact": {
+    "greeting": "Let's Build Something Amazing",
+    "message": "I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.",
+    "links": [
+      {
+        "icon": "📧",
+        "text": "maithanir74@gmail.com",
+        "url": "mailto:maithanir74@gmail.com"
+      },
+      {
+        "icon": "💼",
+        "text": "LinkedIn",
+        "url": "https://www.linkedin.com/in/maithani74"
+      },
+      {
+        "icon": "💻",
+        "text": "GitHub",
+        "url": "https://github.com/maithani74"
+      }
+    ]
+  }
+}
